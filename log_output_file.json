@@ -1158,3 +1158,5 @@
 {"timestamp": "2026-11-30 01:53:18", "site_name": "Sanya Dec '26", "changed_tickets": ["HYROX PRO DOUBLES MEN | Sunday", "HYROX PRO MEN | Saturday"], "changed_statuses": ["Sold out", "Sold out"]}
 {"timestamp": "2026-11-30 01:58:45", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-11-30 02:01:41", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | SATURDAY"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 04:37:22", "site_name": "Sanya Dec '26", "changed_tickets": ["HYROX PRO DOUBLES MEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 04:39:14", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX DOUBLES MIXED | Wednesday", "HYROX MEN | Wednesday"], "changed_statuses": ["Sold out", "Sold out", "Available"]}
