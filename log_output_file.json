@@ -1183,3 +1183,6 @@
 {"timestamp": "2026-12-01 06:12:13", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | MONDAY"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-12-01 06:14:04", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Saturday"], "changed_statuses": ["Available"]}
 {"timestamp": "2026-12-01 07:53:42", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 08:08:24", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 08:12:04", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | MONDAY"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 08:13:54", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Saturday"], "changed_statuses": ["Sold out"]}
