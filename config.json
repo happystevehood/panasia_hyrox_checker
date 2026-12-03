@@ -30,7 +30,7 @@
    },
    {
       "name": "Hong Kong Jan '27",
-      "priority": "medium",
+      "priority": "high",
       "site_type": "hyrox_event_page_india",
       "url": "https://hk.hyrox.com/event/hyrox-hong-kong-season-26-27-s7u9ly",
       "status_file": "hong_kong_jan_27_status.json",
@@ -66,7 +66,7 @@
    },
    {
       "name": "Bangkok Feb '27",
-      "priority": "low",
+      "priority": "medium",
       "site_type": "hyrox_event_page_india",
       "url": "https://thailand.hyrox.com/event/hyrox-bangkok-season-26-27-mphguo",
       "status_file": "bangkok_feb_27_status.json",
@@ -106,6 +106,15 @@
       "site_type": "hyrox_event_page_india",
       "url": "https://japan.hyrox.com/event/hyrox-nagoya-season-27-28-vyhk3j",
       "status_file": "nagoya_apr_27_status.json",
+      "email_to": "happychildhood@yahoo.com",
+      "exclude_prefixes" : ["CHARITY"]
+   },
+   {
+      "name": "Incheon May '27",
+      "priority": "low",
+      "site_type": "hyrox_event_page_india",
+      "url": "https://korea.hyrox.com/event/hyrox-incheon-season-27-28-ewkirj",
+      "status_file": "incheon_may_27_status.json",
       "email_to": "happychildhood@yahoo.com",
       "exclude_prefixes" : ["CHARITY"]
    }
