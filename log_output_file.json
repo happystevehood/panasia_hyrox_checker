@@ -1155,3 +1155,76 @@
 {"timestamp": "2026-11-29 20:39:18", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-11-30 00:12:13", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | SATURDAY"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-11-30 00:53:28", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 01:53:18", "site_name": "Sanya Dec '26", "changed_tickets": ["HYROX PRO DOUBLES MEN | Sunday", "HYROX PRO MEN | Saturday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-11-30 01:58:45", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-11-30 02:01:41", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | SATURDAY"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 04:37:22", "site_name": "Sanya Dec '26", "changed_tickets": ["HYROX PRO DOUBLES MEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 04:39:14", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX DOUBLES MIXED | Wednesday", "HYROX MEN | Wednesday"], "changed_statuses": ["Sold out", "Sold out", "Available"]}
+{"timestamp": "2026-11-30 06:10:25", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday", "HYROX WOMEN | Thursday"], "changed_statuses": ["Available", "Available"]}
+{"timestamp": "2026-11-30 07:23:35", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-11-30 07:53:32", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 08:10:33", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-11-30 08:39:07", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX MEN | Wednesday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-11-30 08:49:20", "site_name": "Brisbane Mar '27", "changed_tickets": ["HYROX MEN | Monday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-11-30 12:39:07", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Wednesday", "HYROX PRO WOMEN | Friday"], "changed_statuses": ["Available", "Sold out"]}
+{"timestamp": "2026-11-30 12:43:52", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Friday", "HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE MEN | Thursday", "HYROX ADAPTIVE WOMEN | Friday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX ADAPTIVE WOMEN | Thursday", "HYROX WOMEN | Friday"], "changed_statuses": ["Available", "Available", "Available", "Available", "Available", "Available", "Available"]}
+{"timestamp": "2026-11-30 14:10:26", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-11-30 15:23:20", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday", "HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-11-30 15:53:36", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 16:14:00", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 16:39:08", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX PRO WOMEN | Friday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-11-30 16:43:51", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Friday", "HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE MEN | Thursday", "HYROX ADAPTIVE WOMEN | Friday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX ADAPTIVE WOMEN | Thursday", "HYROX DOUBLES MEN | Thursday", "HYROX WOMEN | Friday"], "changed_statuses": ["Sold out", "Sold out", "Sold out", "Sold out", "Sold out", "Sold out", "Sold out", "Sold out"]}
+{"timestamp": "2026-11-30 20:13:53", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 00:39:07", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 04:38:59", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 04:43:43", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Friday", "HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE MEN | Thursday", "HYROX ADAPTIVE WOMEN | Friday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX ADAPTIVE WOMEN | Thursday"], "changed_statuses": ["Available", "Available", "Available", "Available", "Available", "Available"]}
+{"timestamp": "2026-12-01 05:23:28", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 05:53:19", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday", "HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out", "Available"]}
+{"timestamp": "2026-12-01 06:12:13", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | MONDAY"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 06:14:04", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Saturday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 07:53:42", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 08:08:24", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 08:12:04", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX ADAPTIVE MEN | MONDAY"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 08:13:54", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 08:37:28", "site_name": "Sanya Dec '26", "changed_tickets": ["HYROX PRO DOUBLES MEN | Sunday", "HYROX WOMENS RELAY | Saturday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-12-01 08:39:19", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX DOUBLES MIXED | Saturday", "HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Available", "Available", "Sold out"]}
+{"timestamp": "2026-12-01 08:45:52", "site_name": "Hanoi Mar '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 09:23:34", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 10:10:26", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX PRO MEN | Friday"], "changed_statuses": ["Available", "Available"]}
+{"timestamp": "2026-12-01 11:23:34", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-01 12:10:26", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX PRO MEN | Friday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-12-01 12:14:03", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Friday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 12:37:14", "site_name": "Sanya Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX DOUBLES MIXED | Saturday", "HYROX DOUBLES WOMEN | Sunday", "HYROX MEN | Saturday", "HYROX MENS RELAY | Saturday", "HYROX MIXED RELAY | Saturday", "HYROX PRO DOUBLES MEN | Sunday", "HYROX PRO DOUBLES WOMEN | Sunday", "HYROX PRO MEN | Saturday", "HYROX PRO WOMEN | Saturday", "HYROX WOMEN | Sunday", "HYROX WOMENS RELAY | Saturday"], "changed_statuses": ["Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out"]}
+{"timestamp": "2026-12-01 12:39:04", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 16:10:20", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 16:39:08", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES WOMEN | Friday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 18:10:23", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-01 22:10:39", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 00:38:57", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX DOUBLES WOMEN | Friday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-12-02 00:43:42", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 00:49:11", "site_name": "Brisbane Mar '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 01:23:50", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 01:53:23", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 02:10:41", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 04:10:16", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 04:38:46", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 04:40:34", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 04:43:31", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 06:13:54", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX PRO MEN | Friday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 08:38:51", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 08:45:23", "site_name": "Hanoi Mar '27", "changed_tickets": ["HYROX PRO MEN | Saturday", "HYROX WOMEN | Sunday"], "changed_statuses": ["Available", "Available"]}
+{"timestamp": "2026-12-02 08:49:02", "site_name": "Brisbane Mar '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 09:53:25", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 10:10:19", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 10:14:00", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Friday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 10:53:21", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 12:10:25", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-02 12:38:49", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-02 12:43:35", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Friday", "HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE MEN | Thursday", "HYROX ADAPTIVE WOMEN | Friday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX ADAPTIVE WOMEN | Thursday"], "changed_statuses": ["Sold out", "Sold out", "Sold out", "Sold out", "Sold out", "Sold out"]}
+{"timestamp": "2026-12-02 13:23:32", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX MENS RELAY | Friday", "HYROX WOMENS RELAY | Saturday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-12-02 16:02:18", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Friday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-03 04:39:06", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES WOMEN | Friday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-03 04:47:29", "site_name": "Taipei Mar '27", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | SATURDAY"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-03 06:13:47", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX PRO MEN | Friday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-03 08:38:44", "site_name": "Melbourne Dec '26", "changed_tickets": ["HYROX DOUBLES MIXED | Friday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-03 10:10:17", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Available"]}
