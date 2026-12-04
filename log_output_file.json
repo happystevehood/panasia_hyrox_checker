@@ -1262,3 +1262,4 @@
 {"timestamp": "2026-12-04 08:47:13", "site_name": "Brisbane Mar '27", "changed_tickets": ["HYROX MEN | Monday"], "changed_statuses": ["Available"]}
 {"timestamp": "2026-12-04 08:55:14", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday", "HYROX WOMEN | Friday"], "changed_statuses": ["Available", "Available"]}
 {"timestamp": "2026-12-04 09:25:38", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-04 10:55:09", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Available", "Available"]}
