@@ -1345,3 +1345,5 @@
 {"timestamp": "2026-12-07 02:55:18", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday", "HYROX DOUBLES WOMEN | Thursday", "HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out", "Sold out", "Sold out"]}
 {"timestamp": "2026-12-07 03:23:29", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["SPECTATOR | Sunday"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-12-07 03:55:22", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-07 04:23:22", "site_name": "Kuala Lumpur Dec '26", "changed_tickets": ["HYROX DOUBLES WOMEN | Sunday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-07 04:25:12", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Thursday", "HYROX PRO DOUBLES WOMEN | Saturday", "HYROX WOMEN | Sunday"], "changed_statuses": ["Available", "Available", "Available"]}
