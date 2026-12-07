@@ -2,15 +2,6 @@
   "matrix_email_to": "happychildhood@yahoo.com, dennisoh@gmail.com, deelynlui@gmail.com,rboarotto@gmail.com",
   "sites": [
     {
-      "name": "Sanya Dec '26",
-      "priority": "low",
-      "site_type": "hyrox_event_page_india",
-      "url": "https://china.hyrox.com/event/hyrox-sanya-season-26-27-yart1h",
-      "status_file": "sanya_dec_26_status.json",
-      "email_to": "happychildhood@yahoo.com",
-      "exclude_prefixes" : ["CHARITY"]
-    },
-    {
       "name": "Melbourne Dec '26",
       "priority": "low",
       "site_type": "hyrox_event_page_india",
@@ -30,7 +21,7 @@
    },
    {
       "name": "Hong Kong Jan '27",
-      "priority": "high",
+      "priority": "medium",
       "site_type": "hyrox_event_page_india",
       "url": "https://hk.hyrox.com/event/hyrox-hong-kong-season-26-27-s7u9ly",
       "status_file": "hong_kong_jan_27_status.json",
