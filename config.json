@@ -102,11 +102,11 @@
    },
    {
       "name": "Incheon May '27",
-      "priority": "low",
+      "priority": "medium",
       "site_type": "hyrox_event_page_india",
       "url": "https://korea.hyrox.com/event/hyrox-incheon-season-27-28-ewkirj",
       "status_file": "incheon_may_27_status.json",
-      "email_to": "happychildhood@yahoo.com",
+      "email_to": "happychildhood@yahoo.com, saltandpepper331@gmail.com",
       "exclude_prefixes" : ["CHARITY"]
    }
   ],
