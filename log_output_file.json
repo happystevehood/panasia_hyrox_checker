@@ -1390,3 +1390,4 @@
 {"timestamp": "2026-12-09 12:41:46", "site_name": "Taipei Mar '27", "changed_tickets": ["HYROX MENS RELAY | FRIDAY"], "changed_statuses": ["Available"]}
 {"timestamp": "2026-12-09 14:08:41", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday"], "changed_statuses": ["Available"]}
 {"timestamp": "2026-12-09 16:08:40", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Sunday", "HYROX DOUBLES WOMEN | Thursday"], "changed_statuses": ["Sold out", "Sold out"]}
+{"timestamp": "2026-12-09 16:41:54", "site_name": "Taipei Mar '27", "changed_tickets": ["HYROX MENS RELAY | FRIDAY"], "changed_statuses": ["Sold out"]}
