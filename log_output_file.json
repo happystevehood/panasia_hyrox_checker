@@ -1395,3 +1395,5 @@
 {"timestamp": "2026-12-09 20:37:09", "site_name": "Melbourne Dec '26", "changed_tickets": ["SPECTATOR | Saturday", "SPECTATOR | Sunday", "SPECTATOR | Thursday"], "changed_statuses": ["Available", "Available", "Available"]}
 {"timestamp": "2026-12-09 22:08:32", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday", "HYROX WOMEN | Sunday"], "changed_statuses": ["Available", "Sold out"]}
 {"timestamp": "2026-12-10 00:08:41", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-10 00:37:05", "site_name": "Melbourne Dec '26", "changed_tickets": ["SPECTATOR | Saturday", "SPECTATOR | Sunday", "SPECTATOR | Thursday"], "changed_statuses": ["Sold out", "Sold out", "Sold out"]}
+{"timestamp": "2026-12-10 00:43:47", "site_name": "Brisbane Mar '27", "changed_tickets": ["HYROX DOUBLES WOMEN | Wednesday"], "changed_statuses": ["Sold out"]}
