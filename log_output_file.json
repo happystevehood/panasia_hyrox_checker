@@ -1413,3 +1413,4 @@
 {"timestamp": "2026-12-10 12:37:08", "site_name": "Melbourne Dec '26", "changed_tickets": ["SPECTATOR | Thursday"], "changed_statuses": ["Sold Out"]}
 {"timestamp": "2026-12-10 12:40:26", "site_name": "Hanoi Mar '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX MEN | Saturday", "HYROX PRO MEN | Saturday", "HYROX PRO WOMEN | Saturday", "HYROX WOMEN | Sunday"], "changed_statuses": ["Sold out", "Sold out", "Sold out", "Sold out", "Sold out", "Sold out"]}
 {"timestamp": "2026-12-10 12:42:15", "site_name": "Taipei Mar '27", "changed_tickets": ["HYROX MEN | FRIDAY"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-10 14:14:21", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Saturday"], "changed_statuses": ["Sold out"]}
