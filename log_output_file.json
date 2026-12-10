@@ -1409,3 +1409,4 @@
 {"timestamp": "2026-12-10 08:57:27", "site_name": "Hanoi Mar '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX MEN | Saturday", "HYROX PRO MEN | Saturday", "HYROX PRO WOMEN | Saturday", "HYROX WOMEN | Sunday"], "changed_statuses": ["Available", "Available", "Available", "Available", "Available", "Available"]}
 {"timestamp": "2026-12-10 10:10:38", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | MONDAY", "HYROX DOUBLES MIXED | THURSDAY", "HYROX DOUBLES WOMEN | MONDAY", "HYROX DOUBLES WOMEN | THURSDAY"], "changed_statuses": ["Sold out", "Sold out", "Sold out", "Sold out"]}
 {"timestamp": "2026-12-10 10:14:19", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-10 12:14:08", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Sold out"]}
