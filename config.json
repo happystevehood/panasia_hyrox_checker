@@ -1,24 +1,6 @@
 {
   "matrix_email_to": "happychildhood@yahoo.com, dennisoh@gmail.com, deelynlui@gmail.com,rboarotto@gmail.com",
   "sites": [
-    {
-      "name": "Melbourne Dec '26",
-      "priority": "low",
-      "site_type": "hyrox_event_page_india",
-      "url": "https://australia.hyrox.com/event/hyrox-melbourne-season-26-27-zdo7te",
-      "status_file": "melbourne_dec_26_status.json",
-      "email_to": "",
-      "exclude_prefixes" : ["CHARITY"]
-    },
-    {
-      "name": "Kuala Lumpur Dec '26",
-      "priority": "highest",
-      "site_type": "hyrox_event_page_india",
-      "url": "https://malaysia.hyrox.com/event/hyrox-airasia-kuala-lumpur-season-26-27-gjo5z9",
-      "status_file": "kuala_lumpur_dec_26_status.json",
-      "email_to": "happychildhood@yahoo.com, mastersee010420@gmail.com, jasmine250597@gmail.com, rupschen@gmail.com, Lauracheah55@gmail.com, Yauchinyew@gmail.com, alvinchew1988@gmail.com, dennisoh@gmail.com, Cecelia.ho@gmail.com, Adrian.siew@gmail.com, neetalow@gmail.com, mikosu.stan@gmail.com, deelynlui@gmail.com, jaccuasg@gmail.com, erin.khalil@yahoo.com, yichen14yao@gmail.com, timothytjahja8@gmail.com, eranhusni2011@gmail.com, balqisquudsia@gmail.com, kobvel@gmail.com",
-      "exclude_prefixes" : ["CHARITY"]
-   },
    {
       "name": "Hong Kong Jan '27",
       "priority": "medium",
@@ -26,6 +8,15 @@
       "url": "https://hk.hyrox.com/event/hyrox-hong-kong-season-26-27-s7u9ly",
       "status_file": "hong_kong_jan_27_status.json",
       "email_to": "happychildhood@yahoo.com, eranhusni2011@gmail.com, Mredaouipt@gmail.com",
+      "exclude_prefixes" : ["CHARITY"]
+   },
+   {
+      "name": "Noida Jan '27",
+      "priority": "low",
+      "site_type": "hyrox_event_page_india",
+      "url": "https://india.hyrox.co.in/event/hyrox-noida-season-26-27-a017mu",
+      "status_file": "noida_jan_27_status.json",
+      "email_to": "happychildhood@yahoo.com",
       "exclude_prefixes" : ["CHARITY"]
    },
    {
@@ -113,7 +104,7 @@
   "holding_sites": [
     {
       "name": "Shanghai Oct '26",
-      "priority": "high",
+      "priority": "highest",
       "site_type": "hyrox_event_page_india",
       "url": "https://china.hyrox.com/event/hyrox-shanghai-season-26-27-itfsos",
       "status_file": "shanghai_oct_26_status.json",
