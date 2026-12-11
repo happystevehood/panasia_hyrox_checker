@@ -4,130 +4,134 @@
     "details": [
       {
         "name": "HYROX ADAPTIVE MEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX ADAPTIVE MEN | Saturday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX ADAPTIVE MEN | Thursday",
-        "status": "Available"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX ADAPTIVE WOMEN | Friday",
-        "status": "Available"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX ADAPTIVE WOMEN | Sunday",
-        "status": "Available"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX ADAPTIVE WOMEN | Thursday",
-        "status": "Available"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES MEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES MEN | Sunday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES MEN | Thursday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES MIXED | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES MIXED | Saturday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES MIXED | Thursday",
-        "status": "Available"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES WOMEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES WOMEN | Sunday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX DOUBLES WOMEN | Thursday",
-        "status": "Available"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX MEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX MEN | Saturday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX MEN | Thursday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX MENS RELAY | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX MIXED RELAY | Sunday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX PRO DOUBLES MEN | Saturday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX PRO DOUBLES WOMEN | Saturday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX PRO MEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX PRO WOMEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX WOMEN | Friday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX WOMEN | Sunday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX WOMEN | Thursday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "HYROX WOMENS RELAY | Saturday",
-        "status": "Sold out"
+        "status": "Sold Out"
       },
       {
         "name": "SPECTATOR | Friday",
-        "status": "Available"
-      },
-      {
-        "name": "SPECTATOR | Saturday",
-        "status": "Available"
-      },
-      {
-        "name": "SPECTATOR | Sunday",
         "status": "Sold out"
       },
       {
+        "name": "SPECTATOR | Saturday",
+        "status": "Sold Out"
+      },
+      {
+        "name": "SPECTATOR | Sunday",
+        "status": "Sold Out"
+      },
+      {
         "name": "SPECTATOR | Thursday",
+        "status": "Sold Out"
+      },
+      {
+        "name": "Timing Chip Replacement",
         "status": "Available"
       }
     ]
