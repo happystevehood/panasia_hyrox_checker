@@ -1419,3 +1419,6 @@
 {"timestamp": "2026-12-10 20:36:55", "site_name": "Melbourne Dec '26", "changed_tickets": ["SPECTATOR | Friday"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-12-10 20:42:02", "site_name": "Taipei Mar '27", "changed_tickets": ["HYROX MEN | FRIDAY"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2026-12-10 20:43:54", "site_name": "Brisbane Mar '27", "changed_tickets": ["HYROX DOUBLES MIXED | Wednesday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-11 02:08:48", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-11 02:12:30", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Friday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-11 02:16:09", "site_name": "Incheon May '27", "changed_tickets": ["HYROX PRO WOMEN | Friday |"], "changed_statuses": ["Available"]}
