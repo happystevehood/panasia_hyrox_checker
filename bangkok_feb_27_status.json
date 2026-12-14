@@ -3,6 +3,30 @@
     "found": true,
     "details": [
       {
+        "name": "HYROX ADAPTIVE MEN | Friday",
+        "status": "Available"
+      },
+      {
+        "name": "HYROX ADAPTIVE MEN | Saturday",
+        "status": "Available"
+      },
+      {
+        "name": "HYROX ADAPTIVE MEN | Thursday",
+        "status": "Available"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Friday",
+        "status": "Available"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Sunday",
+        "status": "Available"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Thursday",
+        "status": "Available"
+      },
+      {
         "name": "HYROX DOUBLES MEN | Friday",
         "status": "Sold out"
       },
@@ -52,7 +76,7 @@
       },
       {
         "name": "HYROX MENS RELAY | Saturday",
-        "status": "Sold out"
+        "status": "Available"
       },
       {
         "name": "HYROX MIXED RELAY | Sunday",
