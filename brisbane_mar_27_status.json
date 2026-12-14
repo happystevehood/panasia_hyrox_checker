@@ -3,6 +3,46 @@
     "found": true,
     "details": [
       {
+        "name": "HYROX ADAPTIVE MEN | Friday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE MEN | Monday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE MEN | Saturday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE MEN | Thursday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE MEN | Wednesday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Friday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Monday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Sunday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Thursday",
+        "status": "Sold out"
+      },
+      {
+        "name": "HYROX ADAPTIVE WOMEN | Wednesday",
+        "status": "Sold out"
+      },
+      {
         "name": "HYROX DOUBLES MEN | Friday",
         "status": "Sold out"
       },
@@ -48,7 +88,7 @@
       },
       {
         "name": "HYROX DOUBLES WOMEN | Monday",
-        "status": "Sold out"
+        "status": "Available"
       },
       {
         "name": "HYROX DOUBLES WOMEN | Sunday",
@@ -60,7 +100,7 @@
       },
       {
         "name": "HYROX DOUBLES WOMEN | Wednesday",
-        "status": "Sold out"
+        "status": "Available"
       },
       {
         "name": "HYROX MEN | Friday",
