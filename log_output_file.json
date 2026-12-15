@@ -87,3 +87,5 @@
 {"timestamp": "2026-12-15 00:10:18", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Thursday"], "changed_statuses": ["Available"]}
 {"timestamp": "2026-12-15 01:25:30", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX ADAPTIVE MEN | Friday", "HYROX ADAPTIVE MEN | Saturday", "HYROX ADAPTIVE MEN | Thursday", "HYROX ADAPTIVE WOMEN | Friday", "HYROX ADAPTIVE WOMEN | Sunday", "HYROX ADAPTIVE WOMEN | Thursday"], "changed_statuses": ["Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out", "Sold Out"]}
 {"timestamp": "2026-12-15 01:55:32", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX MENS RELAY | Saturday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-15 02:08:46", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | MONDAY", "HYROX DOUBLES MIXED | THURSDAY", "HYROX DOUBLES WOMEN | MONDAY", "HYROX DOUBLES WOMEN | THURSDAY"], "changed_statuses": ["Sold out", "Sold out", "Sold out", "Sold out"]}
+{"timestamp": "2026-12-15 02:10:36", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Thursday"], "changed_statuses": ["Sold out"]}
