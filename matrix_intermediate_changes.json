@@ -1,20 +1,13 @@
 {
   "Hong Kong Jan '27": [
     "HYROX WOMEN",
-    "HYROX DOUBLES WOMEN"
+    "HYROX DOUBLES MIXED"
+  ],
+  "Incheon May '27": [
+    "HYROX PRO WOMEN"
   ],
   "Bangkok Feb '27": [
-    "HYROX MENS RELAY",
-    "HYROX DOUBLES WOMEN"
-  ],
-  "Osaka Jan '27": [
-    "HYROX DOUBLES MIXED",
-    "HYROX DOUBLES WOMEN"
-  ],
-  "Brisbane Mar '27": [
-    "HYROX DOUBLES WOMEN"
-  ],
-  "Auckland Feb '27": [
-    "HYROX MEN"
+    "HYROX PRO DOUBLES WOMEN",
+    "HYROX PRO DOUBLES MEN"
   ]
 }
