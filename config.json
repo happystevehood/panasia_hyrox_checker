@@ -30,7 +30,7 @@
    },
    {
       "name": "Osaka Jan '27",
-      "priority": "medium",
+      "priority": "high",
       "site_type": "hyrox_event_page_india",
       "url": "https://japan.hyrox.com/event/hyrox-osaka-season-26-27-km7hfs",
       "status_file": "osaka_jan_27_status.json",
@@ -48,7 +48,7 @@
    },
    {
       "name": "Bangkok Feb '27",
-      "priority": "high",
+      "priority": "highest",
       "site_type": "hyrox_event_page_india",
       "url": "https://thailand.hyrox.com/event/hyrox-bangkok-season-26-27-mphguo",
       "status_file": "bangkok_feb_27_status.json",
@@ -57,7 +57,7 @@
    },
    {
       "name": "Hanoi Mar '27",
-      "priority": "low",
+      "priority": "medium",
       "site_type": "hyrox_event_page_india",
       "url": "https://vietnam.hyrox.com/event/hyrox-hanoi-season-26-27-31sau9",
       "status_file": "hanoi_mar_27_status.json",
@@ -66,7 +66,7 @@
    },   
    {
       "name": "Taipei Mar '27",
-      "priority": "low",
+      "priority": "medium",
       "site_type": "hyrox_event_page_india",
       "url": "https://tw.hyrox.com/event/hyrox-taipei-season-26-27-30s7hj",
       "status_file": "taipe_mar_27_status.json",
