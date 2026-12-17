@@ -1,16 +1,9 @@
 [
   {
-    "name": "Noida Jan '27",
+    "name": "Shanghai Feb '27",
     "priority": "low",
-    "on_sale": true,
-    "url": "https://hyrox.com/event/hyrox-noida/",
-    "email_to": "happychildhood@yahoo.com"
-  },
-  {
-    "name": "Incheon May '27",
-    "priority": "low",
-    "on_sale": true,
-    "url": "https://hyrox.com/event/hyrox-incheon/",
+    "on_sale": false,
+    "url": "https://hyrox.com/event/hyrox-shanghai/",
     "email_to": "happychildhood@yahoo.com"
   },
   {
