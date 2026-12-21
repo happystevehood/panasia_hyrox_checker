@@ -1,5 +1,5 @@
 {
-  "matrix_email_to": "happychildhood@yahoo.com, dennisoh@gmail.com, deelynlui@gmail.com, rboarotto@gmail.com, fathmathn@gmail.com, viccotanady@gmail.com, gogzta@gmail.com, kmbhaug@gmail.com, ikram.tuan.mustapha@gmail.com, Kaenaob@gmail.com, lokkenyue@gmail.com, hanliang912@hotmail.com, kktankeith@gmail.com, dlau6314@gmail.com, johanghaus@gmail.com, heytherechaju@gmail.com, ridzjcob@gmail.com, leejookhim@gmail.com, jigoreal@yahoo.com, Tugastugas1608@gmail.com, Azzataidin@gmail.com, punzalangraizelle@gmail.com, Adityaagung137gmail.com, bieroberts23@gmail.com, twolaughingswallows@gmail.com,  amj6886@yahoo.com, aidyjohanfitness@gmail.com, Mirza.affandy@yahoo.com",
+  "matrix_email_to": "happychildhood@yahoo.com, dennisoh@gmail.com, deelynlui@gmail.com, rboarotto@gmail.com, fathmathn@gmail.com, gogzta@gmail.com, kmbhaug@gmail.com, ikram.tuan.mustapha@gmail.com, Kaenaob@gmail.com, lokkenyue@gmail.com, hanliang912@hotmail.com, kktankeith@gmail.com, dlau6314@gmail.com, johanghaus@gmail.com, heytherechaju@gmail.com, ridzjcob@gmail.com, leejookhim@gmail.com, jigoreal@yahoo.com, Tugastugas1608@gmail.com, Azzataidin@gmail.com, punzalangraizelle@gmail.com, Adityaagung137gmail.com, bieroberts23@gmail.com, twolaughingswallows@gmail.com,  amj6886@yahoo.com, aidyjohanfitness@gmail.com, Mirza.affandy@yahoo.com, cxperformancelab@gmail.com",
   "sites": [
    {
       "name": "Hong Kong Jan '27",
@@ -70,8 +70,8 @@
       "site_type": "hyrox_event_page_india",
       "url": "https://tw.hyrox.com/event/hyrox-taipei-season-26-27-30s7hj",
       "status_file": "taipe_mar_27_status.json",
-      "email_to": "happychildhood@yahoo.com, Tugastugas1608@gmail.com, Boonseonglim89@gmail.com",
-      "exclude_prefixes" : ["CHARITY", "HYROX ADAPTIVE"]
+      "email_to": "happychildhood@yahoo.com, Tugastugas1608@gmail.com, Boonseonglim89@gmail.com, eranhusni2011@gmail.com",
+      "exclude_prefixes" : ["CHARITY"]
    },
    {
       "name": "Brisbane Mar '27",
