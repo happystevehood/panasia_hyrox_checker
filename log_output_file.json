@@ -213,3 +213,6 @@
 {"timestamp": "2026-12-21 04:57:06", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday", "HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Sold out", "Sold out"]}
 {"timestamp": "2026-12-21 05:25:26", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | MONDAY", "HYROX DOUBLES MIXED | SATURDAY", "HYROX DOUBLES MIXED | THURSDAY", "HYROX DOUBLES WOMEN | MONDAY"], "changed_statuses": ["Available", "Available", "Available", "Available"]}
 {"timestamp": "2026-12-21 05:55:19", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | MONDAY", "HYROX DOUBLES MIXED | SATURDAY", "HYROX DOUBLES MIXED | THURSDAY", "HYROX DOUBLES WOMEN | MONDAY"], "changed_statuses": ["Sold out", "Sold out", "Sold out", "Sold out"]}
+{"timestamp": "2026-12-21 06:08:56", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-21 06:10:45", "site_name": "Bangkok Feb '27", "changed_tickets": ["HYROX DOUBLES MIXED | Thursday", "HYROX PRO DOUBLES WOMEN | Saturday"], "changed_statuses": ["Available", "Available"]}
+{"timestamp": "2026-12-21 06:17:58", "site_name": "Incheon May '27", "changed_tickets": ["HYROX PRO WOMEN | Friday |"], "changed_statuses": ["Available"]}
