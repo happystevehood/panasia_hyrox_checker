@@ -383,3 +383,5 @@
 {"timestamp": "2026-12-28 13:23:27", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MEN | Thursday", "HYROX DOUBLES MIXED | Saturday", "HYROX DOUBLES MIXED | Thursday"], "changed_statuses": ["Sold out", "Sold out", "Sold out"]}
 {"timestamp": "2026-12-28 14:53:49", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | Saturday", "HYROX DOUBLES MIXED | Thursday"], "changed_statuses": ["Available", "Available"]}
 {"timestamp": "2026-12-28 15:53:29", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2026-12-28 16:23:28", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Thursday"], "changed_statuses": ["Available"]}
+{"timestamp": "2026-12-28 16:25:18", "site_name": "Osaka Jan '27", "changed_tickets": ["HYROX DOUBLES MIXED | MONDAY", "HYROX DOUBLES MIXED | SATURDAY", "HYROX DOUBLES MIXED | THURSDAY"], "changed_statuses": ["Available", "Available", "Available"]}
