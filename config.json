@@ -39,11 +39,11 @@
    },
    {
       "name": "Auckland Feb '27",
-      "priority": "medium",
+      "priority": "low",
       "site_type": "hyrox_event_page_india",
       "url": "https://newzealand.hyrox.com/event/hyrox-auckland-season-26-27-i0bvn6",
       "status_file": "auckland_feb_27_status.json",
-      "email_to": "happychildhood@yahoo.com",
+      "email_to": "",
       "exclude_prefixes" : ["CHARITY", "HYROX ADAPTIVE"]
    },
    {
