@@ -469,3 +469,4 @@
 {"timestamp": "2027-01-01 04:08:29", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX WOMEN | Friday"], "changed_statuses": ["Sold out"]}
 {"timestamp": "2027-01-01 06:08:47", "site_name": "Auckland Feb '27", "changed_tickets": ["HYROX MEN | Friday", "HYROX WOMEN | Friday"], "changed_statuses": ["Available", "Available"]}
 {"timestamp": "2027-01-01 10:53:23", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Sold out"]}
+{"timestamp": "2027-01-01 11:23:22", "site_name": "Hong Kong Jan '27", "changed_tickets": ["HYROX WOMEN | Sunday"], "changed_statuses": ["Available"]}
